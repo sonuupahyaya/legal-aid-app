@@ -1,5 +1,5 @@
 LEGAL AID APP - React + Tailwind + Bootstrap + Ionic (Scaffold)
-
+open this in your brouser-:https://legal-aid-app-three.vercel.app/
 How to run locally (after download):
 
 1. Install Node.js (v18+) and npm.
